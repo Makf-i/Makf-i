@@ -1,5 +1,9 @@
 # Hi 👋, I'm Althaf
-I'm pursuing a B.Tech in Electrical and Electronics Engineering at the College of Engineering Trivandrum. I'm a passionate developer with hands-on experience in Flutter, Python, and AI/ML. My interests lie at the intersection of electrical systems and intelligent software—I love exploring how hardware and software can work together to solve real-world problems. Whether it's building sleek, high-performance mobile apps or applying machine learning to embedded systems, I'm always eager to innovate, learn, and contribute to impactful projects.
+Electrical and Electronics Engineering graduate from the College of Engineering Trivandrum, interested in building software that bridges the gap between hardware and intelligent systems.
+
+I work with **C/C++, Python, embedded systems, and Linux**, with hands-on experience in real-time data acquisition, firmware development, IoT-based automation, and hardware-software integration. My projects range from developing DSP-based power quality monitoring systems to building network-connected embedded applications and exploring AI-driven solutions.
+
+I'm particularly interested in embedded software, firmware engineering, systems programming, and intelligent edge applications. I enjoy understanding how things work at both the hardware and software levels—and turning that understanding into practical solutions.
 
 
 ## 🌐 Socials:
